@@ -20,7 +20,7 @@ def scrape():
     posts = soup.select(".etme_widget_message_wrap")
 
     results = []
-    for post in posts[-5:]:  # ۵ پست آخر
+    for post in posts[-6:]:  # ۵ پست آخر
         text_el = post.select_one(".etme_widget_message_text")
         time_el = post.select_one(".etme_widget_message_date time")
         link_el = post.select_one(".etme_widget_message_date")
