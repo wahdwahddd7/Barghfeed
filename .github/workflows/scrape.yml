@@ -2,7 +2,7 @@ name: Scrape Eitaa Posts
 
 on:
   schedule:
-    - cron: '0 * * * *'    # هر یک ساعت، دقیقه صفر
+    - cron: '0 */3 * * *'    # هر یک ساعت، دقیقه صفر
   workflow_dispatch:
 
 jobs:
